@@ -7,10 +7,9 @@ TODOS: HTTOOP is not yet finished, there is a lot of things which *can* be done.
 * sort HTTP header by priority (Date, Server, Host at first)
 * implement Range header
 * implement Cookie header
-* parse UTF-8 MIME header field syntax
-* parse HTTP header comments
+* parse UTF-8 MIME header field syntax (esp. Content-Disposition)
+* parse HTTP header comments (Via, Server, User-Agent)
 * Implement Authentication-Info header
-* Implement Digest.parse() method
 
 * check if gzip content-encoding is already implemented
 * rename all uppercase status exception classes into lowercase PEP8 conform?
