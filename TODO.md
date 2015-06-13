@@ -22,6 +22,7 @@ Here is a list of things which still need to be done:
 * check if gzip content-encoding is already implemented
 
 ###Design
+* Implement Body().lock()
 * rename all uppercase status exception classes into lowercase PEP8 conform?
 * from __future__ import unicode_literals in all modules
 * implement pickle-ability?
