@@ -13,6 +13,10 @@ Here is a list of things which still need to be done:
 * parse HTTP header comments (Via, Server, User-Agent)
 * Implement Authentication-Info header
 * add Content-Disposition HeaderElement
+* sort auth headers by security (Digest first, then Basic)
+
+###API
+* make Date() comparable and castable
 
 ###codecs
 * check if gzip content-encoding is already implemented
@@ -28,6 +32,7 @@ Here is a list of things which still need to be done:
 ###discussion TBD
 * parse coordinate query string ("500,400" → dict(x=500, y=400) ?
 * parse HTTP/1.0 query strings with ';' separated params?
+* limit the number of http header?
 
 ###Future
 * Implement HTTP/2 → https://github.com/spaceone/httoop.http2
