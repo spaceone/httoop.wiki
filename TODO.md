@@ -17,6 +17,7 @@ Here is a list of things which still need to be done:
 
 ###API
 * make Date() comparable and castable
+* move StateMachine.parse_chunked_body into a Codec used by Body.parse()
 
 ###codecs
 * check if gzip content-encoding is already implemented
