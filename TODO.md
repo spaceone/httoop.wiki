@@ -1,28 +1,35 @@
-TODOS: HTTOOP is not yet finished, there is a lot of things which *can* be done.
-
-* implement the scetched test cases
+Here is a list of things which still need to be done:
+ 
+###meta
+* implement more test cases (goal: 90% coverage)
 * add module documentation
 * add sphinx-autodoc
 
+###HTTP header
 * sort HTTP header by priority (Date, Server, Host at first)
 * implement Range header
 * implement Cookie header
 * parse UTF-8 MIME header field syntax (esp. Content-Disposition)
 * parse HTTP header comments (Via, Server, User-Agent)
 * Implement Authentication-Info header
+* add Content-Disposition HeaderElement
 
+###codecs
 * check if gzip content-encoding is already implemented
+
+###Design
 * rename all uppercase status exception classes into lowercase PEP8 conform?
 * from __future__ import unicode_literals in all modules
 * implement pickle-ability?
 * remove UTF-8 default in URI
-* add Content-Disposition HeaderElement
 * check all __repr__ methods
 * use single global gettext for error messages
 
+###discussion TBD
 * parse coordinate query string ("500,400" → dict(x=500, y=400) ?
 * parse HTTP/1.0 query strings with ';' separated params?
 
-* Implement HTTP/2
+###Future
+* Implement HTTP/2 → https://github.com/spaceone/httoop.http2
 * Implement ProxyStateMachine
 * Implement HTTP cache utilities
