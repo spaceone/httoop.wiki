@@ -9,11 +9,12 @@ Here is a list of things which still need to be done:
 * sort HTTP header by priority (Date, Server, Host at first)
 * implement Range header
 * implement Cookie header
-* parse UTF-8 MIME header field syntax (esp. Content-Disposition)
 * parse HTTP header comments (Via, Server, User-Agent)
 * Implement Authentication-Info header
 * add Content-Disposition HeaderElement
 * sort auth headers by security (Digest first, then Basic)
+* Header fields with UTF-8 should be composed in MIME syntax
+* splitting of header params (';') and Authentication (',') probably currently fail.
 
 ###API
 * make Date() comparable and castable
