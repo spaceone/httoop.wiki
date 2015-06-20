@@ -11,17 +11,15 @@ Here is a list of things which still need to be done:
 * implement Cookie header
 * parse HTTP header comments (Via, Server, User-Agent)
 * Implement Authentication-Info header
-* add Content-Disposition HeaderElement
 * sort auth headers by security (Digest first, then Basic)
 * Header fields with UTF-8 should be composed in MIME syntax
-* splitting of header params (';') and Authentication (',') probably currently fail.
 
 ###API
-* make Date() comparable and castable
 * move StateMachine.parse_chunked_body into a Codec used by Body.parse()
 
 ###codecs
 * check if gzip content-encoding is already implemented
+* use pythons original codecs?
 
 ###Design
 * Implement Body().lock()
