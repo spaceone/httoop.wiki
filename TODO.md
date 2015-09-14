@@ -11,6 +11,7 @@ Here is a list of things which still need to be done:
 * parse HTTP header comments (Via, Server, User-Agent)
 * Implement Authentication-Info header
 * Header fields with UTF-8 should be composed in MIME syntax
+* Add a HeaderElement flag which makes the header composed in multiple lines / → headers as list
 
 ###API
 * move StateMachine.parse_chunked_body into a Codec used by Body.parse()
