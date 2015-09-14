@@ -6,12 +6,10 @@ Here is a list of things which still need to be done:
 * add sphinx-autodoc
 
 ###HTTP header
-* sort HTTP header by priority (Date, Server, Host at first)
 * implement Range header
 * implement Cookie header
 * parse HTTP header comments (Via, Server, User-Agent)
 * Implement Authentication-Info header
-* sort auth headers by security (Digest first, then Basic)
 * Header fields with UTF-8 should be composed in MIME syntax
 
 ###API
