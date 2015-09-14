@@ -20,6 +20,9 @@ Here is a list of things which still need to be done:
 * check if gzip content-encoding is already implemented
 * use pythons original codecs?
 
+###general
+* fix Date.parse() for different timezones
+
 ###Design
 * Implement Body().lock()
 * rename all uppercase status exception classes into lowercase PEP8 conform?
