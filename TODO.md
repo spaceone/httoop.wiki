@@ -17,6 +17,7 @@ Here is a list of things which still need to be done:
 * move StateMachine.parse_chunked_body into a Codec used by Body.parse()
 
 ###codecs
+* improove codecs in general; iterencode/iterdecode should work better
 * check if gzip content-encoding is already implemented
 * use pythons original codecs?
 
