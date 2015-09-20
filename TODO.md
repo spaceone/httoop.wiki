@@ -36,6 +36,7 @@ Here is a list of things which still need to be done:
 * parse coordinate query string ("500,400" → dict(x=500, y=400) ?
 * parse HTTP/1.0 query strings with ';' separated params?
 * limit the number of http header?
+* Implement Body.__getitem__ for slicing?
 
 # httoop 2.0
 * Implement HTTP/2 → https://github.com/spaceone/httoop.http2
