@@ -14,10 +14,12 @@ Here is a list of things which still need to be done:
 * implement Content-Encoding codecs (gzip/deflate) in statemachine
 * Header fields with UTF-8 should be composed in MIME syntax
 * move StateMachine.parse_chunked_body into a Codec used by Body.parse() ?!
-* rename all uppercase status exception classes into lowercase PEP8 conform?
+* <s>rename all uppercase status exception classes into lowercase PEP8 conform?</s>
 * remove UTF-8 default in URI
 * punycode support
 * make every error message translateable (via gettext)
+* namespaces
+* non-strict error behavior (e.g. ignore invalid headers)
 
 ###codecs
 * use pythons original codecs?
