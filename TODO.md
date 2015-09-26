@@ -20,6 +20,7 @@ Here is a list of things which still need to be done:
 * make every error message translateable (via gettext)
 * namespaces
 * non-strict error behavior (e.g. ignore invalid headers)
+* turn every parsing method into an optional coroutine
 
 ###codecs
 * use pythons original codecs?
