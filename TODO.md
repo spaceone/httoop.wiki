@@ -8,15 +8,18 @@ Here is a list of things which still need to be done:
 * add sphinx-autodoc
 
 ##TODO
-* implement Range header + integration in statemachine
-* implement Cookie header + Cookie-storage-utils
-* implement Content-Encoding codecs (gzip/deflate) in statemachine
+* <s>implement Range header + integration in statemachine</s>
+* <s>implement Cookie header</s> + Cookie-storage-utils
+* <s>implement Content-Encoding codecs (gzip/deflate) in statemachine<s> works?
 * Header fields with UTF-8 should be composed in MIME syntax
 * move StateMachine.parse_chunked_body into a Codec used by Body.parse() ?!
 * <s>rename all uppercase status exception classes into lowercase PEP8 conform?</s>
 * namespaces
 * non-strict error behavior (e.g. ignore invalid headers)
 * turn every parsing method into an optional coroutine
+* implement (instead of InvalidFoo) → ParseError(reason=syntax-error|decode-error|encode-error, what=URI, ABNF=rule, data=...)
+* CLI Client
+* parse multiple status lines e.g. 100-continue + (leading CRLF?)
 
 ###codecs
 * use pythons original codecs?
