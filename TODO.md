@@ -8,16 +8,12 @@ Here is a list of things which still need to be done:
 * add sphinx-autodoc
 
 ##TODO
-* Date.parse() is not timezone-aware?!
 * implement Range header + integration in statemachine
 * implement Cookie header + Cookie-storage-utils
 * implement Content-Encoding codecs (gzip/deflate) in statemachine
 * Header fields with UTF-8 should be composed in MIME syntax
 * move StateMachine.parse_chunked_body into a Codec used by Body.parse() ?!
 * <s>rename all uppercase status exception classes into lowercase PEP8 conform?</s>
-* remove UTF-8 default in URI
-* punycode support
-* make every error message translateable (via gettext)
 * namespaces
 * non-strict error behavior (e.g. ignore invalid headers)
 * turn every parsing method into an optional coroutine
@@ -31,15 +27,15 @@ Here is a list of things which still need to be done:
 * parse HTTP header comments (Via, Server, User-Agent)
 * Implement Authentication-Info header
 * Implement Body().lock()
-* from __future__ import unicode_literals in all modules
+* `from __future__ import unicode_literals` in all modules
 * implement pickle-ability?
-* check all __repr__ methods
+* check all `__repr__` methods
 
 ##discussion TBD
 * parse coordinate query string ("500,400" → dict(x=500, y=400) ?
 * parse HTTP/1.0 query strings with ';' separated params?
 * limit the number of http header?
-* Implement Body.__getitem__ for slicing?
+* Implement `Body.__getitem__` for slicing?
 
 # httoop 2.0
 * Implement HTTP/2 → https://github.com/spaceone/httoop.http2
