@@ -2,15 +2,17 @@ Here is a list of things which still need to be done:
 
 # httoop 1.0
 
-##meta
+## meta
 * implement more test cases (goal: 90% coverage)
 * add module documentation
 * add sphinx-autodoc
 
-##TODO
+## TODO
 * <s>implement Range header + integration in statemachine</s>
 * <s>implement Cookie header</s> + Cookie-storage-utils
-* <s>implement Content-Encoding codecs (gzip/deflate) in statemachine<s> works?
+* <s>implement Content-Encoding codecs (gzip/deflate) in statemachine<s>
+* <s>Implement Forwarded header</s>
+* <s>Implement WSGI components</s>
 * Header fields with UTF-8 should be composed in MIME syntax
 * move StateMachine.parse_chunked_body into a Codec used by Body.parse() ?!
 * <s>rename all uppercase status exception classes into lowercase PEP8 conform?</s>
@@ -21,7 +23,7 @@ Here is a list of things which still need to be done:
 * CLI Client
 * parse multiple status lines e.g. 100-continue + (leading CRLF?)
 
-###codecs
+### codecs
 * use pythons original codecs?
 * Implement iterencode/iterdecode for every Codec
 
@@ -34,7 +36,7 @@ Here is a list of things which still need to be done:
 * implement pickle-ability?
 * check all `__repr__` methods
 
-##discussion TBD
+## discussion TBD
 * parse coordinate query string ("500,400" → dict(x=500, y=400) ?
 * parse HTTP/1.0 query strings with ';' separated params?
 * limit the number of http header?
